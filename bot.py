@@ -285,6 +285,7 @@ def main():
         result = None
 
         if command in ["close", "exit"]:
+            save_data(book)
             print("Good bye!")
             break
 
@@ -317,8 +318,6 @@ def main():
 
         if result:
             print(result)
-        
-        save_data(book)
 
 
 if __name__ == "__main__":
